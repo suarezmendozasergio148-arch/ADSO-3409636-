@@ -1,0 +1,51 @@
+Entero n, i, aprobados, reprobados
+Real nota1, nota2, nota3, promedio_alumno, suma_promedios, promedio_grupal
+Cadena [20] nombre, codigo
+
+Inicio
+    aprobados <- 0
+    reprobados <- 0
+    suma_promedios <- 0
+    
+    Escriba "Cuantos estudiantes desea ingresar?: "
+    Lea n
+    Llamar Nueva_Linea
+    
+    Para i <- 1 Hasta n Haga
+        Escriba "--- Estudiante ", i, " ---"
+        Llamar Nueva_Linea
+        Escriba "Codigo: "
+        Lea codigo
+        Escriba "Nombre: "
+        Lea nombre
+        Escriba "Nota 1: "
+        Lea nota1
+        Escriba "Nota 2: "
+        Lea nota2
+        Escriba "Nota 3: "
+        Lea nota3
+	    
+	    promedio_alumno <- (nota1 + nota2 + nota3) / 3
+        suma_promedios <- suma_promedios + promedio_alumno
+        
+        Si (promedio_alumno >= 3.0) Entonces
+            aprobados <- aprobados + 1
+        Sino
+            reprobados <- reprobados + 1
+        Fin Si
+        
+        Escriba "Promedio de ", nombre, ": ", promedio_alumno
+        Llamar Nueva_Linea
+        Llamar Nueva_Linea
+    Fin Para
+    
+    promedio_grupal <- suma_promedios / n
+    
+    Escriba "--- RESULTADOS FINALES ---"
+    Llamar Nueva_Linea
+    Escriba "Estudiantes que aprobaron: ", aprobados
+    Llamar Nueva_Linea
+    Escriba "Estudiantes que NO aprobaron: ", reprobados
+    Llamar Nueva_Linea
+    Escriba "Nota promedio del grupo: ", promedio_grupal
+Fin

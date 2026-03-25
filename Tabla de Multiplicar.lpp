@@ -1,0 +1,14 @@
+Entero tabla, i, resultado
+
+Inicio
+    llamar posicionar_cursor(40,5)
+    Escriba "Ingrese el numero para generar la tabla: "
+    Lea tabla
+    Llamar Nueva_Linea    
+    
+    Para i <- 1 Hasta 10 Haga
+        resultado <- tabla * i
+        Escriba tabla, " x ", i, " = ", resultado
+        Llamar Nueva_Linea
+    Fin Para
+Fin

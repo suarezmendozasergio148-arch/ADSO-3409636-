@@ -1,0 +1,16 @@
+Entero n, i
+Real factorial
+
+Inicio
+    Escriba "Ingrese un numero para calcular su factorial: "
+    Lea n
+    
+    factorial <- 1
+    
+    Para i <- 1 Hasta n Haga
+        factorial <- factorial * i
+    Fin Para
+    
+    Llamar Nueva_Linea
+    Escriba "El factorial de ", n, " es: ", factorial
+Fin

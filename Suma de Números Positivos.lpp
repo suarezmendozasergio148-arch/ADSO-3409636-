@@ -1,0 +1,17 @@
+entero numero, suma 
+
+Inicio
+    
+    suma <- 0
+    
+    Escriba "Ingrese un numero: "
+    Lea numero
+    
+    Mientras (numero >= 0) Haga
+        suma <- suma + numero
+        Escriba "Ingrese otro numero: "
+        Lea numero
+    Fin Mientras
+    
+    Escriba "La suma total de los numeros ingresados es: ", suma 
+Fin

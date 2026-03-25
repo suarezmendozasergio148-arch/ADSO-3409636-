@@ -1,0 +1,23 @@
+Entero n, i, a, b, temp
+
+Inicio
+    Escriba "Ingrese cuantos numeros de la serie desea ver: "
+    Lea n
+ 
+    a <- 0
+    b <- 1
+    
+    Escriba "Secuencia de Fibonacci:"
+    Llamar Nueva_Linea
+    
+    Para i <- 1 Hasta n Haga
+       
+        Escriba a, "  "
+        
+        temp <- a + b
+        a <- b
+        b <- temp
+    Fin Para
+    
+    Llamar Nueva_Linea
+Fin

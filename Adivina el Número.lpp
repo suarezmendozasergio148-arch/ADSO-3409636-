@@ -1,0 +1,26 @@
+Entero secreto, intento
+
+Inicio
+   
+    secreto <- (38) + 1
+    
+    Escriba "¡He pensado un numero entre 1 y 100! Intenta adivinarlo."
+    Llamar Nueva_Linea
+    
+    Repita
+        Escriba "Ingresa tu numero: "
+        Lea intento
+        
+        Si (intento > secreto) Entonces
+            Escriba "El numero secreto es menor."
+        Sino
+            Si (intento < secreto) Entonces
+                Escriba "El numero secreto es mayor."
+            Fin Si
+        Fin Si
+        Llamar Nueva_Linea
+        
+    Hasta (intento = secreto)
+    
+    Escriba "¡Felicidades! Adivinaste el numero."
+Fin
